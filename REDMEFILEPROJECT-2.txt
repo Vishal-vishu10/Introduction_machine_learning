@@ -1,0 +1,63 @@
+Exploration and Analysis: German Bank Loan Prediction  
+
+Project Overview:
+
+This project aims to develop a machine learning model for predicting loan defaults based on historical data. The process involves structured steps including data exploration, visualization, and the application of various machine learning algorithms. The goal is to create a reproducible project demonstrating the development of a predictive model for loan default prediction.
+
+Project Structure:
+
+1. Data Understanding and Cleaning:
+   - Understand the dataset's contents and column descriptions.
+   - Perform summary statistics analysis for numerical and categorical columns.
+   - Handle missing values and duplicates.
+   - Impute missing data where necessary.
+
+2. Data Visualization:
+   - Visualize numerical feature distributions using histograms, density plots, and boxplots.
+   - Explore correlations between numerical features using pair plots and heatmaps.
+   - Analyze categorical features using count plots with and without 'default' as the hue.
+
+3. Machine Learning Models:
+   - Identify the target variable ('default') and predictor variables (numerical and categorical).
+   - Encode nominal columns using one-hot encoding and ordinal columns using ordered ranking.
+   - Scale numerical features using Standard Scaler.
+   - Split data into training and testing sets with stratification.
+   - Hyperparameter tune machine learning models using GridSearch and cross-validation.
+   - Fit models on the training set and evaluate performance on the testing set.
+   - Compare models using AUC-PR and ROC curves along with AUC values for different thresholds.
+   - Finalize the model based on AUC-PR values and determine a custom threshold for optimal recall performance.
+
+Repository Structure:
+
+
+Exploration and Analysis: 
+German Bank Loan Prediction  /
+│
+├── CSV datafiles/
+│   ├── DataGerman_bank.csv              # Original dataset
+│   ├── Step1output.csv                  # dataset after data cleaning
+│
+├── Jupyter notebooks/
+│   ├── ML_PROJECTCODE.ipynb
+│
+└── README.txt	
+Getting Started:
+
+- Clone the repository to your local machine.
+- Install the required libraries and dependencies listed in the project environment.
+- Run the Jupyter notebooks in the notebooks/ directory in the specified order to follow the project steps.
+- Explore the data, visualizations, and model evaluations as presented in the notebooks.
+
+Necessary Python Libraries:
+
+- pandas
+- numpy
+- matplotlib
+- seaborn
+- scikit-learn
+- jupyter
+- xgboost
+
+Conclusion:
+
+This project demonstrates a comprehensive approach to building and evaluating machine learning models for loan default prediction. By following the provided steps and exploring the notebooks, users can gain insights into the data, model performance, and strategies for improving recall in imbalanced classification scenarios.
